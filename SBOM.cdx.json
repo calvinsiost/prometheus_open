@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:f858d478-2292-4206-a46e-8b4afd6e999c",
+  "serialNumber": "urn:uuid:57ffb8af-b7b4-4154-af81-95c8c08f2900",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-07T01:09:16Z",
+    "timestamp": "2026-12-07T15:58:46Z",
     "tools": {
       "components": [
         {
@@ -30,11 +30,11 @@
       "properties": [
         {
           "name": "ecbyts:sourceCommit",
-          "value": "af274961291a04e9eeb7afeda3f8bc3f258baf8c"
+          "value": "eb50175c360e285fdf44ec3f8a8e016e6a590bce"
         },
         {
           "name": "ecbyts:sourceCommitTimestampUtc",
-          "value": "2026-12-07T01:09:16Z"
+          "value": "2026-12-07T15:58:46Z"
         },
         {
           "name": "ecbyts:targetRepository",
