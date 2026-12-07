@@ -1,0 +1,140 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:f858d478-2292-4206-a46e-8b4afd6e999c",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-07T01:09:16Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "prometheus-open-staging-exporter",
+          "version": "2.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:generic/calvinsiost/prometheus_open@0.1.0",
+      "name": "prometheus_open",
+      "version": "0.1.0",
+      "description": "Clean-room inference engine, partitioned VCM (DFree), pure-Rust Q4_0 runtime, and deterministic verifiers for Prometheus / ProSys (code-only release; binary weights held pending AGPL-3.0 section 1/11 legal review).",
+      "licenses": [
+        {
+          "license": {
+            "id": "AGPL-3.0-only"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "ecbyts:sourceCommit",
+          "value": "af274961291a04e9eeb7afeda3f8bc3f258baf8c"
+        },
+        {
+          "name": "ecbyts:sourceCommitTimestampUtc",
+          "value": "2026-12-07T01:09:16Z"
+        },
+        {
+          "name": "ecbyts:targetRepository",
+          "value": "calvinsiost/prometheus_open"
+        },
+        {
+          "name": "ecbyts:binaryWeightsIncluded",
+          "value": "false"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:cargo/ecbt-runtime-rs@0.1.0",
+      "name": "ecbt-runtime-rs",
+      "version": "0.1.0",
+      "purl": "pkg:cargo/ecbt-runtime-rs@0.1.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "AGPL-3.0-only"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "ecbyts:externalRustCrates",
+          "value": "0"
+        },
+        {
+          "name": "ecbyts:rustEdition",
+          "value": "2021"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/torch@>=2.2,<3",
+      "name": "torch",
+      "version": ">=2.2,<3",
+      "purl": "pkg:pypi/torch",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "ecbyts:pyprojectSpec",
+          "value": "torch>=2.2,<3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/numpy@>=1.26,<3",
+      "name": "numpy",
+      "version": ">=1.26,<3",
+      "purl": "pkg:pypi/numpy",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "ecbyts:pyprojectSpec",
+          "value": "numpy>=1.26,<3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pytest@>=8.0",
+      "name": "pytest",
+      "version": ">=8.0",
+      "purl": "pkg:pypi/pytest",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "ecbyts:pyprojectSpec",
+          "value": "pytest>=8.0"
+        }
+      ]
+    }
+  ]
+}

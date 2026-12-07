@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prometheus-open"
+version = "0.1.0"
+description = "Clean-room inference engine, partitioned VCM (DFree), pure-Rust Q4_0 runtime, and deterministic verifiers for Prometheus / ProSys"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "AGPL-3.0-only" }
+authors = [{ name = "ECBYTS LTDA", email = "contato@ecbyts.com" }]
+dependencies = [
+  "numpy>=1.26,<3",
+  "torch>=2.2,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["ecbt_vcm*", "ecbt_ai*"]
+
+[tool.pytest.ini_options]
+testpaths = ["ecbt_vcm"]

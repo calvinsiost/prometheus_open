@@ -1,0 +1,20 @@
+[package]
+name = "ecbt-runtime-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Clean-room pure-Rust inference runtime & deterministic verifiers for ECBT a10-Fast (206M) and VCM"
+license = "AGPL-3.0-only"
+
+[lib]
+name = "ecbt_runtime_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ecbt-runtime-rs"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = "symbols"

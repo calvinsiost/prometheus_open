@@ -1,0 +1,11 @@
+Prometheus / ProSys Open Inference Engine (calvinsiost/prometheus_open)
+Copyright (c) 2026 ECBYTS LTDA (CNPJ 68.538.915/0001-99)
+
+Licenca aberta: GNU Affero General Public License v3.0 (SPDX: AGPL-3.0-only).
+Veja LICENSE e LICENSE-DUAL.md na raiz do repositorio.
+
+Componentes e Dependencias de Terceiros (conforme pyproject.toml):
+- ecbt_runtime_rs (Rust 2021): 0 crates externos (100% Rust stdlib).
+- torch (>=2.2,<3): BSD-3-Clause.
+- numpy (>=1.26,<3): BSD-3-Clause.
+- pytest (>=8.0, opcional dev/test): MIT.
